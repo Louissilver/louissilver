@@ -4,7 +4,7 @@
 
 ## 🧰 Habilidades e Ferramentas
 
-- **Testes Automatizados:** Cypress, Selenium, Cucumber
+- **Testes Automatizados:** Cypress, Playwright, Cucumber
 - **Testes de API e Performance:** Postman, K6  
 - **Linguagens:** JavaScript, SQL, HTML/CSS  
 - **Versionamento e Integração:** Git, Bitbucket, Docker  
@@ -24,13 +24,11 @@
 - Bacharelado em Ciência da Computação - Universidade LaSalle
 - Especialização em **Gestão da Experiência do Cliente** – Universidade LaSalle
 - Especialização em **Gestão de Projetos** - USP Esalq (em andamento)
-- Especialização em **Engenharia de Qualidade** - PUC Minas (em andamento)
-- Certificações Adobe: Real-Time CDP e Journey Optimizer Business Practitioner  
+- Especialização em **Engenharia de Qualidade** - PUC Minas
 
 ## 🧠 Interesses Atuais
 
 - Aplicações de **IA em QA e DevOps**  
-- Engenharia de Prompt  
 
 ## 📫 Vamos conversar?
 
