@@ -117,7 +117,6 @@ const METRICS = [
   ['regressão E2E', '1h20 → 22 min'],
 ];
 const ROUTES = { total: 162, covered: 160 };
-const SITES = ['calculecerto.com', 'aquaramonitor.com', 'treinora.vercel.app'];
 
 function build({ W, fs, lh, pad, cellCols, metricX, liveX, who, foot }) {
   const cw = fs * 0.6;
@@ -136,7 +135,7 @@ function build({ W, fs, lh, pad, cellCols, metricX, liveX, who, foot }) {
     t += 0.2;
     show(text(x, y, cmd, C.ink, ' font-weight="700"'));
     // a capa da cor do fundo desliza em passos e revela uma letra por vez
-    out.push(`<g class="clip" clip-path="url(#row${Math.round(y)})"><rect class="cover" x="${x}" y="${y - fs}" width="${(w + 4).toFixed(1)}" height="${fs + 7}" fill="${C.bg}" style="--w:${(w + 4).toFixed(1)}px;animation:type ${dur.toFixed(2)}s steps(${cmd.length}) ${t.toFixed(2)}s both"/></g>`);
+    out.push(`<g clip-path="url(#row${Math.round(y)})"><rect class="cover" x="${x}" y="${y - fs}" width="${(w + 4).toFixed(1)}" height="${fs + 7}" fill="${C.bg}" style="--w:${(w + 4).toFixed(1)}px;animation:type ${dur.toFixed(2)}s steps(${cmd.length}) ${t.toFixed(2)}s both"/></g>`);
     clips.push(`<clipPath id="row${Math.round(y)}"><rect x="${x}" y="${y - fs}" width="${(w + 4).toFixed(1)}" height="${fs + 7}"/></clipPath>`);
     t += dur + 0.2;
     y += lh;
@@ -174,7 +173,7 @@ function build({ W, fs, lh, pad, cellCols, metricX, liveX, who, foot }) {
   y += lh * 0.5;
 
   command('ls ~/projetos');
-  SITES.forEach((s, i) => {
+  PROJECTS.forEach(({ url: s }, i) => {
     show(text(pad, y, s, C.cyan) + `<circle class="led" cx="${liveX + 5}" cy="${y - fs * 0.32}" r="4.5" fill="${C.green}" style="animation-delay:${i * 0.35}s"/>` + text(liveX + 18, y, 'no ar', C.green));
     t += 0.15; y += lh;
   });
@@ -190,7 +189,7 @@ function build({ W, fs, lh, pad, cellCols, metricX, liveX, who, foot }) {
   return frame({
     W, H, fs,
     title: 'Terminal de Luís Fernando da Silveira',
-    desc: 'QA Lead e IA aplicada a testes na AI/R Webjump. Resultados com IA: 160 de 162 rotas de API cobertas, com 2.169 requests, 1.840 deles nos primeiros 10 dias, 472 cenários E2E em 54 dias, com pico de 350 em 5 semanas, 19 bugs capturados, 12 grupos de defeitos na API. Também: regressão E2E de 1h20 para 22 minutos. Projetos no ar: calculecerto.com, aquaramonitor.com e treinora.vercel.app.',
+    desc: `QA Lead e IA aplicada a testes na AI/R Webjump. Resultados: ${METRICS.map(([k, v, more]) => `${k}: ${v}${more ? ` (${more})` : ''}`).join('; ')}. Projetos no ar: ${PROJECTS.map((p) => p.url).join(', ')}.`,
     defs: `${clips.join('')}<clipPath id="one"><rect width="96" height="96"/></clipPath><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.cyan}" stop-opacity="0"/><stop offset="1" stop-color="${C.cyan}" stop-opacity=".09"/></linearGradient>`,
     body: `<rect width="${W}" height="40" fill="${C.bar}"/>
 <rect y="${footY}" width="${W}" height="36" fill="${C.bar}"/>
@@ -261,7 +260,7 @@ function card(p, { W, fs, lh, pad, wide }) {
   y = wide ? 136 : y + 8;
   return frame({
     W, H: y + 22, fs, title: p.name, desc: p.text,
-    defs: '<clipPath id="tank"><rect width="168" height="88" rx="3"/></clipPath>',
+    defs: p.art === 'reservatorio' ? '<clipPath id="tank"><rect width="168" height="88" rx="3"/></clipPath>' : '',
     body: `${led}${name}${url}${lines}${text(pad, y, p.tech, C.dim)}<g transform="${art}">${ART[p.art]()}</g>`,
   });
 }
@@ -390,10 +389,10 @@ function career(size) {
 const EDUCATION = [
   ['Claude Certified Architect', 'Anthropic', 'cert'],
   ['GitHub Copilot', 'Microsoft', 'cert'],
-  ['Pós em Qualidade e Teste de Software', 'PUC Minas'],
+  ['Eng. de Qualidade e Teste de Software', 'PUC Minas, pós-graduação'],
   ['MBA em Gestão de Projetos', 'USP/Esalq, cursando', 'now'],
-  ['MBA em Experiência do Cliente', 'La Salle'],
-  ['Ciências da Computação', 'La Salle'],
+  ['MBA em Gestão da Experiência do Cliente', 'La Salle'],
+  ['Ciência da Computação', 'La Salle'],
 ];
 
 function education(size) {

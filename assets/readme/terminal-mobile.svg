@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 647" width="440" height="647" role="img" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="15">
-<title>Terminal de Luís Fernando da Silveira</title><desc>QA Lead e IA aplicada a testes na AI/R Webjump. Resultados com IA: 160 de 162 rotas de API cobertas, com 2.169 requests, 1.840 deles nos primeiros 10 dias, 472 cenários E2E em 54 dias, com pico de 350 em 5 semanas, 19 bugs capturados, 12 grupos de defeitos na API. Também: regressão E2E de 1h20 para 22 minutos. Projetos no ar: calculecerto.com, aquaramonitor.com e treinora.vercel.app.</desc>
+<title>Terminal de Luís Fernando da Silveira</title><desc>QA Lead e IA aplicada a testes na AI/R Webjump. Resultados: rotas de API com IA: 160 de 162 cobertas (3 serviços, com Newman); suíte de API: 2.169 requests (1.840 nos primeiros 10 dias); cenários E2E com IA: 472 em 54 dias (pico de 350 em 5 semanas); bugs no E2E: 19 capturados; defeitos na API: 12 grupos (incluindo falhas de autorização); regressão E2E: 1h20 → 22 min. Projetos no ar: calculecerto.com, aquaramonitor.com, treinora.vercel.app.</desc>
 <style>
 text{white-space:pre}
 .show{animation:on .01s both}
@@ -47,13 +47,13 @@ text{white-space:pre}
 <text x="303" y="27" fill="#8094a1" textLength="117.0">qa desde 2020</text>
 <g class="show" style="animation-delay:0.40s"><text x="20" y="75" fill="#ffb454" textLength="9.0" font-weight="700">$</text></g>
 <g class="show" style="animation-delay:0.60s"><text x="38" y="75" fill="#dbe7ee" textLength="54.0" font-weight="700">whoami</text></g>
-<g class="clip" clip-path="url(#row75)"><rect class="cover" x="38" y="60" width="58.0" height="22" fill="#0a1016" style="--w:58.0px;animation:type 0.30s steps(6) 0.60s both"/></g>
+<g clip-path="url(#row75)"><rect class="cover" x="38" y="60" width="58.0" height="22" fill="#0a1016" style="--w:58.0px;animation:type 0.30s steps(6) 0.60s both"/></g>
 <g class="show" style="animation-delay:1.10s"><text x="20" y="100" fill="#5ad1e6" textLength="225.0" font-weight="700">Luís Fernando da Silveira</text></g>
 <g class="show" style="animation-delay:1.22s"><text x="20" y="125" fill="#dbe7ee" textLength="252.0">QA Lead + IA na AI/R Webjump</text></g>
 <g class="show" style="animation-delay:1.34s"><text x="20" y="150" fill="#8094a1" textLength="342.0">Crio agentes de IA que testam software</text></g>
 <g class="show" style="animation-delay:1.46s"><text x="20" y="187.5" fill="#ffb454" textLength="9.0" font-weight="700">$</text></g>
 <g class="show" style="animation-delay:1.66s"><text x="38" y="187.5" fill="#dbe7ee" textLength="135.0" font-weight="700">qa --resultados</text></g>
-<g class="clip" clip-path="url(#row188)"><rect class="cover" x="38" y="172.5" width="139.0" height="22" fill="#0a1016" style="--w:139.0px;animation:type 0.75s steps(15) 1.66s both"/></g>
+<g clip-path="url(#row188)"><rect class="cover" x="38" y="172.5" width="139.0" height="22" fill="#0a1016" style="--w:139.0px;animation:type 0.75s steps(15) 1.66s both"/></g>
 <g class="show" style="animation-delay:2.61s"><text x="20" y="212.5" fill="#3ddc97" textLength="9.0">✓</text><text x="38" y="212.5" fill="#8094a1" textLength="171.0">rotas de API com IA</text><text x="232" y="212.5" fill="#dbe7ee" textLength="171.0" font-weight="700">160 de 162 cobertas</text></g>
 <rect x="20.00" y="227.50" width="11.93" height="11.93" rx="1.5" fill="#243440"/><rect x="20.00" y="227.50" width="11.93" height="11.93" rx="1.5" fill="#3ddc97" style="animation:on .25s 2.76s both,pulse 2.4s 5.8s ease-in-out infinite"/>
 <rect x="34.93" y="227.50" width="11.93" height="11.93" rx="1.5" fill="#243440"/><rect x="34.93" y="227.50" width="11.93" height="11.93" rx="1.5" fill="#3ddc97" style="animation:on .25s 2.77s both"/>
@@ -224,7 +224,7 @@ text{white-space:pre}
 <g class="show" style="animation-delay:5.86s"><text x="20" y="438.05555555555554" fill="#3ddc97" textLength="9.0">✓</text><text x="38" y="438.05555555555554" fill="#8094a1" textLength="117.0">regressão E2E</text><text x="232" y="438.05555555555554" fill="#dbe7ee" textLength="117.0" font-weight="700">1h20 → 22 min</text></g>
 <g class="show" style="animation-delay:6.01s"><text x="20" y="475.55555555555554" fill="#ffb454" textLength="9.0" font-weight="700">$</text></g>
 <g class="show" style="animation-delay:6.21s"><text x="38" y="475.55555555555554" fill="#dbe7ee" textLength="117.0" font-weight="700">ls ~/projetos</text></g>
-<g class="clip" clip-path="url(#row476)"><rect class="cover" x="38" y="460.55555555555554" width="121.0" height="22" fill="#0a1016" style="--w:121.0px;animation:type 0.65s steps(13) 6.21s both"/></g>
+<g clip-path="url(#row476)"><rect class="cover" x="38" y="460.55555555555554" width="121.0" height="22" fill="#0a1016" style="--w:121.0px;animation:type 0.65s steps(13) 6.21s both"/></g>
 <g class="show" style="animation-delay:7.06s"><text x="20" y="500.55555555555554" fill="#5ad1e6" textLength="144.0">calculecerto.com</text><circle class="led" cx="237" cy="495.75555555555553" r="4.5" fill="#3ddc97" style="animation-delay:0s"/><text x="250" y="500.55555555555554" fill="#3ddc97" textLength="45.0">no ar</text></g>
 <g class="show" style="animation-delay:7.21s"><text x="20" y="525.5555555555555" fill="#5ad1e6" textLength="153.0">aquaramonitor.com</text><circle class="led" cx="237" cy="520.7555555555556" r="4.5" fill="#3ddc97" style="animation-delay:0.35s"/><text x="250" y="525.5555555555555" fill="#3ddc97" textLength="45.0">no ar</text></g>
 <g class="show" style="animation-delay:7.36s"><text x="20" y="550.5555555555555" fill="#5ad1e6" textLength="171.0">treinora.vercel.app</text><circle class="led" cx="237" cy="545.7555555555556" r="4.5" fill="#3ddc97" style="animation-delay:0.7s"/><text x="250" y="550.5555555555555" fill="#3ddc97" textLength="45.0">no ar</text></g>

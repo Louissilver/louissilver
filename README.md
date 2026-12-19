@@ -4,7 +4,7 @@
 
 São mais de 6 anos em QA, agora amplificados por IA: crio agentes que executam testes, gravam evidência e abrem bugs, e levo essas ferramentas para o dia a dia do time. Essa parte de IA também é certificada: sou Claude Certified Architect pela Anthropic.
 
-<picture><source media="(max-width: 600px)" srcset="./assets/readme/agentes-mobile.svg"><img src="./assets/readme/agentes-desktop.svg" width="100%" alt="Agentes de IA. QA Autopilot: agente que lê o cenário Gherkin, usa o browser, grava o vídeo e abre o bug no Jira. Também: skills e plugins de Claude usados pelo time de QA, servidor MCP que acompanha a frota de agentes, teste de agentes de IA (comportamento, custo e instruções) vídeos de treinamento narrados com voz gerada localmente, auditoria de automações de horas para 8 a 10 minutos e palestra sobre IA para 450 pessoas ao vivo."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/readme/agentes-mobile.svg"><img src="./assets/readme/agentes-desktop.svg" width="100%" alt="Agentes de IA. QA Autopilot: agente que lê o cenário Gherkin, usa o browser, grava o vídeo e abre o bug no Jira. Também: skills e plugins de Claude usados pelo time de QA, servidor MCP que acompanha a frota de agentes, teste de agentes de IA (comportamento, custo e instruções), vídeos de treinamento narrados com voz gerada localmente, auditoria de automações de horas para 8 a 10 minutos e palestra sobre IA para 450 pessoas ao vivo."></picture>
 
 Fora do trabalho, desenvolvo produtos próprios de ponta a ponta com agentes de IA, da arquitetura ao deploy:
 
@@ -18,7 +18,7 @@ Fora do trabalho, desenvolvo produtos próprios de ponta a ponta com agentes de 
 
 <picture><source media="(max-width: 600px)" srcset="./assets/readme/carreira-mobile.svg"><img src="./assets/readme/carreira-desktop.svg" width="100%" alt="Carreira. 2026: Analista QA Sênior III e QA Lead, AI/R Webjump. 2025: Analista QA Sênior II. 2024: Analista QA Sênior I. 2022: Analista QA Pleno. 2021: Analista de Testes, GVDASA. 2020: Estágio em Teste de Software, GVDASA."></picture>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/readme/formacao-mobile.svg"><img src="./assets/readme/formacao-desktop.svg" width="100%" alt="Formação. Claude Certified Architect, Anthropic. GitHub Copilot, Microsoft. Pós em Engenharia de Qualidade e Teste de Software, PUC Minas. MBA em Gestão de Projetos, USP/Esalq, em andamento. MBA em Gestão da Experiência do Cliente, La Salle. Ciências da Computação, La Salle."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/readme/formacao-mobile.svg"><img src="./assets/readme/formacao-desktop.svg" width="100%" alt="Formação. Claude Certified Architect, Anthropic. GitHub Copilot, Microsoft. Pós em Engenharia de Qualidade e Teste de Software, PUC Minas. MBA em Gestão de Projetos, USP/Esalq, em andamento. MBA em Gestão da Experiência do Cliente, La Salle. Ciência da Computação, La Salle."></picture>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/readme/rodape-mobile.svg"><img src="./assets/readme/rodape-desktop.svg" width="100%" alt="Pixel art: a capivara detetive ilumina insetos em uma parede de blocos com uma lanterna. Texto: Achou um bug? Me chama."></picture>
 
